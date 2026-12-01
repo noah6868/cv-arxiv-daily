@@ -1,9 +1,11 @@
 ## Human Motion Generation (2026)
-> 14 papers, [archive 2026](./README.md)
+> 16 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
-|**2026-11-25**|**ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics**|Taewoo Kim et.al.|[2611.34027](http://arxiv.org/abs/2611.34027)|<span class="null">—</span>|
+|**2026-11-27**|**Less Noise, More Motion: Revisiting Human Motion Diffusion**|Setareh Cohan et.al.|[2611.38246](http://arxiv.org/abs/2611.38246)|<span class="null">—</span>|
+|**2026-11-26**|**Frequency-Aware Text-to-Motion Generation**|Dang Dinh Nguyen et.al.|[2611.35805](http://arxiv.org/abs/2611.35805)|<span class="null">—</span>|
+|**2026-11-30**|**ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics**|Taewoo Kim et.al.|[2611.34027](http://arxiv.org/abs/2611.34027)|<span class="null">—</span>|
 |**2026-11-11**|**FlashMotion: Ultra-Fast Long-Term 3D Motion Generation**|Kaixing Yang et.al.|[2611.13626](http://arxiv.org/abs/2611.13626)|<span class="null">—</span>|
 |**2026-11-08**|**Kinora: A Versioned Workflow for Text-to-Motion Generation, Robot Retargeting, and Interactive Validation**|Fangcheng Jin et.al.|[2611.11601](http://arxiv.org/abs/2611.11601)|**[link](https://github.com/PoirotJin/kinora)**|
 |**2026-11-06**|**Improving the Diffusability of Motion Tokenizer**|Guanhe Huang et.al.|[2611.10160](http://arxiv.org/abs/2611.10160)|<span class="null">—</span>|

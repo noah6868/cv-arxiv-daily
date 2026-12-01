@@ -1,8 +1,17 @@
 ## Text-to-Motion (2026)
-> 51 papers, [archive 2026](./README.md)
+> 60 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds**|Anbang Wang et.al.|[2611.41277](http://arxiv.org/abs/2611.41277)|<span class="null">—</span>|
+|**2026-11-30**|**Semantic Delta Tokens for Autoregressive Video Generation**|Liyu Jia et.al.|[2611.40891](http://arxiv.org/abs/2611.40891)|<span class="null">—</span>|
+|**2026-11-30**|**ClayBench: Evaluating Text-to-Clay-to-Video Generation**|Hohin Kwan et.al.|[2611.40848](http://arxiv.org/abs/2611.40848)|<span class="null">—</span>|
+|**2026-11-30**|**Pixel Code Policy: Discovering Simple Visuomotor Programs from Demonstrations**|Hanxiao Jiang et.al.|[2611.40331](http://arxiv.org/abs/2611.40331)|<span class="null">—</span>|
+|**2026-11-30**|**Long-Term Composition of Human-Object Interactions**|Dayoung Gong et.al.|[2611.40241](http://arxiv.org/abs/2611.40241)|<span class="null">—</span>|
+|**2026-11-29**|**ModularReactor: Text-Free Whole-Body Human Reaction Generation**|Hajra Anwar Beg et.al.|[2611.40088](http://arxiv.org/abs/2611.40088)|<span class="null">—</span>|
+|**2026-11-29**|**LLM Is a Good Conditioner: End-to-End Sign Language Video Generation with VQ-Diffusion**|Xiao Liu et.al.|[2611.39377](http://arxiv.org/abs/2611.39377)|<span class="null">—</span>|
+|**2026-11-28**|**Emergent Abilities of Tabular Foundation Models: From Tables, to Text, Images, and Robotics**|Marcos V. Conde et.al.|[2611.38843](http://arxiv.org/abs/2611.38843)|<span class="null">—</span>|
+|**2026-11-28**|**GC-Motion: Streaming Text-to-Motion with Granularity-Aware Conditioning and Contact-Guided Decoding**|Leo Fung et.al.|[2611.38624](http://arxiv.org/abs/2611.38624)|<span class="null">—</span>|
 |**2026-11-25**|**SceneDesigner++: A Unified 9-DoF Pose Control Framework for T2I and T2V Generation**|Xincheng Shuai et.al.|[2611.34461](http://arxiv.org/abs/2611.34461)|<span class="null">—</span>|
 |**2026-11-25**|**ProxyGenBench: Benchmarking Proxy-Guided Video Generation**|Zhenchen Tang et.al.|[2611.34457](http://arxiv.org/abs/2611.34457)|<span class="null">—</span>|
 |**2026-11-25**|**Most of the Way There: Turning a Strong Video Prior into an Action-Conditioned World Model**|Zanyi Wang et.al.|[2611.34435](http://arxiv.org/abs/2611.34435)|<span class="null">—</span>|

@@ -1,8 +1,8 @@
 ## Archive 2026
-> 65 papers
+> 76 papers
 
 |Keyword|Papers|
 |---|---|
-|[Text-to-Motion](./Text-to-Motion.md)|51|
-|[Human Motion Generation](./Human-Motion-Generation.md)|14|
+|[Text-to-Motion](./Text-to-Motion.md)|60|
+|[Human Motion Generation](./Human-Motion-Generation.md)|16|
 
