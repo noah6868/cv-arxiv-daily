@@ -2,7 +2,7 @@
 layout: default
 ---
 
-<p class="updated"><span class="dot"></span>Updated on 2026.12.01</p>
+<p class="updated"><span class="dot"></span>Updated on 2026.12.06</p>
 
 <nav class="toc">
 <a href="#text-to-motion">Text-to-Motion</a>
@@ -16,12 +16,21 @@ layout: default
 
 |Year|Text-to-Motion|Human Motion Generation|
 |---|---|---|
-|[2026](./archive/2026/README.md)|[60](./archive/2026/Text-to-Motion.md)|[16](./archive/2026/Human-Motion-Generation.md)|
+|[2026](./archive/2026/README.md)|[69](./archive/2026/Text-to-Motion.md)|[17](./archive/2026/Human-Motion-Generation.md)|
 
 <h2 id="text-to-motion">Text-to-Motion</h2>
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|<span class="null">—</span>|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|<span class="null">—</span>|
+|**2026-12-03**|**Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation**|Yingnan Guo et.al.|[2612.05977](http://arxiv.org/abs/2612.05977)|<span class="null">—</span>|
+|**2026-12-03**|**More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions**|Prajwal Gatti et.al.|[2612.05906](http://arxiv.org/abs/2612.05906)|<span class="null">—</span>|
+|**2026-12-03**|**MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions**|Yuwei Gui et.al.|[2612.05191](http://arxiv.org/abs/2612.05191)|<span class="null">—</span>|
+|**2026-12-03**|**Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky**|Geon Yeong Park et.al.|[2612.05086](http://arxiv.org/abs/2612.05086)|**[link](https://github.com/naver-ai/seoul-world-model-2)**|
+|**2026-12-03**|**What to Cache for Consistent Autoregressive Video Generation**|Yishan Huang et.al.|[2612.04959](http://arxiv.org/abs/2612.04959)|<span class="null">—</span>|
+|**2026-12-02**|**The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation**|Hebao Zhu et.al.|[2612.04640](http://arxiv.org/abs/2612.04640)|<span class="null">—</span>|
+|**2026-12-02**|**GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**|Runqi Meng et.al.|[2612.03474](http://arxiv.org/abs/2612.03474)|<span class="null">—</span>|
 |**2026-11-30**|**Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds**|Anbang Wang et.al.|[2611.41277](http://arxiv.org/abs/2611.41277)|<span class="null">—</span>|
 |**2026-11-30**|**Semantic Delta Tokens for Autoregressive Video Generation**|Liyu Jia et.al.|[2611.40891](http://arxiv.org/abs/2611.40891)|<span class="null">—</span>|
 |**2026-11-30**|**ClayBench: Evaluating Text-to-Clay-to-Video Generation**|Hohin Kwan et.al.|[2611.40848](http://arxiv.org/abs/2611.40848)|<span class="null">—</span>|
@@ -87,6 +96,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions**|Maksat Kengeskanov et.al.|[2612.02450](http://arxiv.org/abs/2612.02450)|<span class="null">—</span>|
 |**2026-11-27**|**Less Noise, More Motion: Revisiting Human Motion Diffusion**|Setareh Cohan et.al.|[2611.38246](http://arxiv.org/abs/2611.38246)|<span class="null">—</span>|
 |**2026-11-26**|**Frequency-Aware Text-to-Motion Generation**|Dang Dinh Nguyen et.al.|[2611.35805](http://arxiv.org/abs/2611.35805)|<span class="null">—</span>|
 |**2026-11-30**|**ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics**|Taewoo Kim et.al.|[2611.34027](http://arxiv.org/abs/2611.34027)|<span class="null">—</span>|

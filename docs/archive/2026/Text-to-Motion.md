@@ -1,8 +1,17 @@
 ## Text-to-Motion (2026)
-> 60 papers, [archive 2026](./README.md)
+> 69 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|<span class="null">—</span>|
+|**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|<span class="null">—</span>|
+|**2026-12-03**|**Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation**|Yingnan Guo et.al.|[2612.05977](http://arxiv.org/abs/2612.05977)|<span class="null">—</span>|
+|**2026-12-03**|**More Than One Way to Crack an Egg: Manner-Conditioned Egocentric Video Generation of Everyday Actions**|Prajwal Gatti et.al.|[2612.05906](http://arxiv.org/abs/2612.05906)|<span class="null">—</span>|
+|**2026-12-03**|**MotionRelay: Real-Time Generation and Continuous Execution of Long-Horizon Humanoid Motions**|Yuwei Gui et.al.|[2612.05191](http://arxiv.org/abs/2612.05191)|<span class="null">—</span>|
+|**2026-12-03**|**Seoul World Model 2: Agentic Simulation of a Real City from Ground to Sky**|Geon Yeong Park et.al.|[2612.05086](http://arxiv.org/abs/2612.05086)|**[link](https://github.com/naver-ai/seoul-world-model-2)**|
+|**2026-12-03**|**What to Cache for Consistent Autoregressive Video Generation**|Yishan Huang et.al.|[2612.04959](http://arxiv.org/abs/2612.04959)|<span class="null">—</span>|
+|**2026-12-02**|**The Inactivity Shortcut: Improving Physics Rewards and Metrics in Inference-Time Scaling for Video Generation**|Hebao Zhu et.al.|[2612.04640](http://arxiv.org/abs/2612.04640)|<span class="null">—</span>|
+|**2026-12-02**|**GLOSS-Relight: Geometry-Anchored Lighting Conditioning for One-Step Video Relighting with Source-Guided Temporal Stabilization**|Runqi Meng et.al.|[2612.03474](http://arxiv.org/abs/2612.03474)|<span class="null">—</span>|
 |**2026-11-30**|**Ref-Renderer: Beyond Geometric Proxies for Appearance-Aware Video Worlds**|Anbang Wang et.al.|[2611.41277](http://arxiv.org/abs/2611.41277)|<span class="null">—</span>|
 |**2026-11-30**|**Semantic Delta Tokens for Autoregressive Video Generation**|Liyu Jia et.al.|[2611.40891](http://arxiv.org/abs/2611.40891)|<span class="null">—</span>|
 |**2026-11-30**|**ClayBench: Evaluating Text-to-Clay-to-Video Generation**|Hohin Kwan et.al.|[2611.40848](http://arxiv.org/abs/2611.40848)|<span class="null">—</span>|

@@ -1,8 +1,9 @@
 ## Human Motion Generation (2026)
-> 16 papers, [archive 2026](./README.md)
+> 17 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions**|Maksat Kengeskanov et.al.|[2612.02450](http://arxiv.org/abs/2612.02450)|<span class="null">—</span>|
 |**2026-11-27**|**Less Noise, More Motion: Revisiting Human Motion Diffusion**|Setareh Cohan et.al.|[2611.38246](http://arxiv.org/abs/2611.38246)|<span class="null">—</span>|
 |**2026-11-26**|**Frequency-Aware Text-to-Motion Generation**|Dang Dinh Nguyen et.al.|[2611.35805](http://arxiv.org/abs/2611.35805)|<span class="null">—</span>|
 |**2026-11-30**|**ContextHands: Completing Hand Motion with Learned Context and Joint-Specific Body Kinematics**|Taewoo Kim et.al.|[2611.34027](http://arxiv.org/abs/2611.34027)|<span class="null">—</span>|
