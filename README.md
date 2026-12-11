@@ -1,4 +1,4 @@
-## Updated on 2026.12.06
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 <details>
@@ -16,12 +16,22 @@
 
 |Year|Text-to-Motion|Human Motion Generation|
 |---|---|---|
-|[2026](./docs/archive/2026/README.md)|[69](./docs/archive/2026/Text-to-Motion.md)|[17](./docs/archive/2026/Human-Motion-Generation.md)|
+|[2026](./docs/archive/2026/README.md)|[79](./docs/archive/2026/Text-to-Motion.md)|[18](./docs/archive/2026/Human-Motion-Generation.md)|
 
 ## Text-to-Motion
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-10**|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan et.al.|[2612.17336](http://arxiv.org/abs/2612.17336)|**[link](https://github.com/cdfan0627/Agentic-Video-Motion-Editing)**|
+|**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Junyu Zhang et.al.|[2612.17239](http://arxiv.org/abs/2612.17239)|null|
+|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Ruiyang Si et.al.|[2612.17172](http://arxiv.org/abs/2612.17172)|null|
+|**2026-12-10**|**CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance**|Xinyi Zhang et.al.|[2612.17010](http://arxiv.org/abs/2612.17010)|null|
+|**2026-12-10**|**Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance**|Jaehyun Lee et.al.|[2612.16660](http://arxiv.org/abs/2612.16660)|null|
+|**2026-12-10**|**HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis**|Omar Ikne et.al.|[2612.16585](http://arxiv.org/abs/2612.16585)|null|
+|**2026-12-10**|**Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent**|Dijia Zhan et.al.|[2612.16356](http://arxiv.org/abs/2612.16356)|null|
+|**2026-12-10**|**Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences**|Haoyuan Xia et.al.|[2612.16259](http://arxiv.org/abs/2612.16259)|**[link](https://github.com/fudan-generative-vision/EmoPref)**|
+|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Xvyuan Liu et.al.|[2612.15470](http://arxiv.org/abs/2612.15470)|null|
+|**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Luchao Qi et.al.|[2612.15464](http://arxiv.org/abs/2612.15464)|null|
 |**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|null|
 |**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|null|
 |**2026-12-03**|**Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation**|Yingnan Guo et.al.|[2612.05977](http://arxiv.org/abs/2612.05977)|null|
@@ -92,12 +102,13 @@
 |**2026-10-30**|**Hawkeye: Reading Illegible Text with Vision Language Models**|Brian Tang et.al.|[2610.41254](http://arxiv.org/abs/2610.41254)|null|
 |**2026-10-29**|**Language-Grounded Force/Torque Pretraining for Extrinsic Contact Perception**|Kazuki Takahashi et.al.|[2610.39314](http://arxiv.org/abs/2610.39314)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 ## Human Motion Generation
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-09**|**Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing**|Haiyang Yan et.al.|[2612.14282](http://arxiv.org/abs/2612.14282)|null|
 |**2026-12-01**|**RoCoCo: Role-Controllable Co-Generation of Video and 3D Motion for Two-Person Interactions**|Maksat Kengeskanov et.al.|[2612.02450](http://arxiv.org/abs/2612.02450)|null|
 |**2026-11-27**|**Less Noise, More Motion: Revisiting Human Motion Diffusion**|Setareh Cohan et.al.|[2611.38246](http://arxiv.org/abs/2611.38246)|null|
 |**2026-11-26**|**Frequency-Aware Text-to-Motion Generation**|Dang Dinh Nguyen et.al.|[2611.35805](http://arxiv.org/abs/2611.35805)|null|
@@ -116,7 +127,7 @@
 |**2026-10-02**|**Rethinking Fixed Temporal Grids: Frequency-Disentangled Motion Generation**|Yunjiao Zhou et.al.|[2610.03012](http://arxiv.org/abs/2610.03012)|null|
 |**2026-10-27**|**SuperMotion: Source-Preserving Denoising for Text-Driven Human Motion Editing**|Fa-Ting Hong et.al.|[2610.01517](http://arxiv.org/abs/2610.01517)|null|
 
-<p align=right>(<a href=#updated-on-20261206>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors

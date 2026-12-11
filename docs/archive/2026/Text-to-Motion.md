@@ -1,8 +1,18 @@
 ## Text-to-Motion (2026)
-> 69 papers, [archive 2026](./README.md)
+> 79 papers, [archive 2026](./README.md)
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**Agentic Video Motion Editing with Point Tracks**|Cheng-De Fan et.al.|[2612.17336](http://arxiv.org/abs/2612.17336)|**[link](https://github.com/cdfan0627/Agentic-Video-Motion-Editing)**|
+|**2026-12-10**|**UpMimic: Unified Physical Grounding of Heterogeneous Motion and Diverse Shapes in Human-Object Interaction**|Junyu Zhang et.al.|[2612.17239](http://arxiv.org/abs/2612.17239)|<span class="null">—</span>|
+|**2026-12-10**|**PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent**|Ruiyang Si et.al.|[2612.17172](http://arxiv.org/abs/2612.17172)|<span class="null">—</span>|
+|**2026-12-10**|**CoAct: Contact-Grounded Human-Scene Interaction Synthesis with Agent Guidance**|Xinyi Zhang et.al.|[2612.17010](http://arxiv.org/abs/2612.17010)|<span class="null">—</span>|
+|**2026-12-10**|**Training-Free Agent-Object Interaction Video Generation via Target Grounding and Frequency-Selective Guidance**|Jaehyun Lee et.al.|[2612.16660](http://arxiv.org/abs/2612.16660)|<span class="null">—</span>|
+|**2026-12-10**|**HandsInMotion: Anatomy-Guided Diffusion for Text- and Body-Conditioned 3D Hand Motion Synthesis**|Omar Ikne et.al.|[2612.16585](http://arxiv.org/abs/2612.16585)|<span class="null">—</span>|
+|**2026-12-10**|**Unified-RUA: Unifying Multimodal Reasoning and Continuous Trajectory Generation in a Robot-Use Agent**|Dijia Zhan et.al.|[2612.16356](http://arxiv.org/abs/2612.16356)|<span class="null">—</span>|
+|**2026-12-10**|**Evaluating and Improving Emotion Alignment in Human-Centric Video Generation via Human Preferences**|Haoyuan Xia et.al.|[2612.16259](http://arxiv.org/abs/2612.16259)|**[link](https://github.com/fudan-generative-vision/EmoPref)**|
+|**2026-12-09**|**Phycoder: Physical Coding Model via Efficient Reinforcement Learning for Generalizable and Native Robot-Use**|Xvyuan Liu et.al.|[2612.15470](http://arxiv.org/abs/2612.15470)|<span class="null">—</span>|
+|**2026-12-09**|**Beyond Motion Copying: Instruction-Guided Character Animation via Instruction Contrast**|Luchao Qi et.al.|[2612.15464](http://arxiv.org/abs/2612.15464)|<span class="null">—</span>|
 |**2026-12-03**|**RoboMo: Bridging Humanoid Motion Generation and Whole-Body Dynamics via a Motion-Tracker-Guided Differentiable World Model**|Chenhui Dong et.al.|[2612.06159](http://arxiv.org/abs/2612.06159)|<span class="null">—</span>|
 |**2026-12-03**|**S $^2$ Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models**|Jiahang Bai et.al.|[2612.06133](http://arxiv.org/abs/2612.06133)|<span class="null">—</span>|
 |**2026-12-03**|**Beyond Joint Generation: Learning Visual--Action Consistency in World Action Models for Cross-Embodiment Navigation**|Yingnan Guo et.al.|[2612.05977](http://arxiv.org/abs/2612.05977)|<span class="null">—</span>|
